@@ -8,6 +8,20 @@ Assert that a gem can be built and is present.
 
 Assert that there is a change log present and contains an entry for the asserted version.
 
+An example for a change log file is:
+
+```
+# Change log of my program
+
+## Version 0.0.2
+
+* Second release
+
+## Version 0.0.1
+
+* First release
+```
+
 The preferred way to maintain a change log is documented in [Keep a CHANGELOG](http://keepachangelog.com/).
 
 ## published_gem
