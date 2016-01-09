@@ -41,9 +41,22 @@ Assert that a tag corresponding to the version is created in the version control
 
 ## version
 
-Assert that there is a version defined in the source code and make the version available for other assertions.
+Assert that there is a version defined in the source code and make the version available for other assertions. The version assertion takes a parameter `version_file` where you can configure the file, where the version is stored. The default is `lib/version.rb`, which is the standard convention for Ruby projects.
 
-Currently the `version` assertion assumes a standard Ruby versioning file at `lib/version.rb`.
+An example for a config using a version with parameter is:
+
+```
+assertions:
+  release_branch:
+  working_directory:
+  version:
+    version_file: src/polkaversion.h
+  change_log:
+  tag:
+  pushed_tag:
+  pushed_code:
+  yes_it_shipped:
+```
 
 The preferred version scheme is [semantic versioning](http://semver.org).
 
